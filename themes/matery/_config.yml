@@ -163,7 +163,7 @@ reward:
   enable: true
   title: 你的赏识是我前进的动力
   wechat: /images/reward-wechat.jpg
-  alipay: /medias/reward/alipay.jpg
+  alipay: /images/reward-wechat.jpg
 
 # Whether to activate the copyright information of the blog and author when copying the post content.
 # minCharNumber: Approve copyright information by copying at least how many characters.
